@@ -3,7 +3,7 @@ import random
 from pokemon import *
 
 NOMES = [
-    "João", "Isabela", "Lorena", "Francisco", "Ricardo", "Diego",
+    "Ash", "Brock", "Lorena", "Francisco", "Ricardo", "Diego",
     "Patrícia", "Marcelo", "Gustavo", "Gerônimo", "Gary"
 ]
 
